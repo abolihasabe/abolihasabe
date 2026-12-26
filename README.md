@@ -23,8 +23,8 @@ Multi-Cloud Architecture (`AWS` · `Azure` · `GCP`) · Kubernetes (`100+ Cluste
 | Repository | Focus | Status |
 | :--- | :--- | :---: |
 | [**`multi-cloud-gpu-kubernetes-llmops`**](https://github.com/abolihasabe/multi-cloud-gpu-kubernetes-llmops) | Production GPU Kubernetes (EKS/GKE/AKS), Terraform IaC, vLLM + Bedrock hybrid inference, NVIDIA DCGM Prometheus alerts & FinOps idle-GPU guardrails | Live Blueprint |
-| `enterprise-idp-gitops-golden-paths` | Backstage IDP templates, ArgoCD multi-cluster GitOps `ApplicationSet`, policy-as-code & SLO burn-rate alerts | Coming Next |
-| `repo-migration-automation` | Sanitized Python CLI for automated Bitbucket → GitHub Enterprise migrations (branch protection, CODEOWNERS, dry-run) | Coming Next |
+| [**`enterprise-idp-gitops-golden-paths`**](https://github.com/abolihasabe/enterprise-idp-gitops-golden-paths) | Backstage IDP templates, ArgoCD multi-cluster GitOps `ApplicationSet`, Kyverno policy-as-code & 99.9% SLO burn-rate alerts | Live Blueprint |
+| [**`repo-migration-automation`**](https://github.com/abolihasabe/repo-migration-automation) | Dependency-free Python CLI for automated Bitbucket → GitHub Enterprise migrations (branch protection, CODEOWNERS, dry-run, unit tests) | Live Blueprint |
 
 ---
 
