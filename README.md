@@ -30,6 +30,31 @@ Multi-Cloud Architecture (`AWS` · `Azure` · `GCP`) · Kubernetes (`100+ Cluste
 
 ### Core Architecture Stack
 
+<p>
+  <img src="https://img.shields.io/badge/AWS-0F1C3A?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-0F1C3A?style=for-the-badge&logo=microsoftazure&logoColor=38BDF8" alt="Azure" />
+  <img src="https://img.shields.io/badge/GCP-0F1C3A?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="GCP" />
+  <img src="https://img.shields.io/badge/Kubernetes-0F1C3A?style=for-the-badge&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/OpenShift-0F1C3A?style=for-the-badge&logo=redhatopenshift&logoColor=EE0000" alt="OpenShift" />
+  <img src="https://img.shields.io/badge/Helm-0F1C3A?style=for-the-badge&logo=helm&logoColor=38BDF8" alt="Helm" />
+  <img src="https://img.shields.io/badge/Docker-0F1C3A?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Terraform-0F1C3A?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
+  <img src="https://img.shields.io/badge/ArgoCD-0F1C3A?style=for-the-badge&logo=argo&logoColor=EF7B4D" alt="ArgoCD" />
+  <img src="https://img.shields.io/badge/Harness-0F1C3A?style=for-the-badge&logo=harness&logoColor=00ADE4" alt="Harness" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-0F1C3A?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Prometheus-0F1C3A?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-0F1C3A?style=for-the-badge&logo=grafana&logoColor=F46800" alt="Grafana" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-0F1C3A?style=for-the-badge&logo=opentelemetry&logoColor=38BDF8" alt="OpenTelemetry" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/NVIDIA%20GPU-0F1C3A?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="NVIDIA GPU" />
+  <img src="https://img.shields.io/badge/Python-0F1C3A?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-0F1C3A?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
+  <img src="https://img.shields.io/badge/Bash-0F1C3A?style=for-the-badge&logo=gnubash&logoColor=E2E8F0" alt="Bash" />
+</p>
+
 - **Clouds:** AWS (`EKS`, `Bedrock`, `SageMaker`, `IAM`, `VPC`, `CloudWatch`) · Microsoft Azure (`AKS`, `Azure DevOps`) · Google Cloud (`GKE`, `Cloud Run`, `Cloud Logging`)
 - **Containers & AI Infra:** Kubernetes, OpenShift, Helm, Docker, vLLM, K8sGPT, NVIDIA GPU Operator & DCGM Exporter, MLOps / LLMOps
 - **IaC, GitOps & CI/CD:** Terraform (modular), CloudFormation, Ansible, ArgoCD, Harness CD, Tekton, Jenkins, GitHub Actions, GitHub Enterprise
